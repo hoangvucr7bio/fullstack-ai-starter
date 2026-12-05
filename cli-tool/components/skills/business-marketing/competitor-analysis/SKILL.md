@@ -257,4 +257,4 @@ When live tools don't cover it, guide user to check manually:
 - Update positioning as market evolves
 
 ---
-> Part of the free FullStack AI Starter — Offer Agent + market-research, competitor-analysis and offer-packaging skills + /offer command. Full system (6 agents, 39 commands, 47 skills, CMO Engine): https://hoangbio.gumroad.com/l/fullstack-ai-business-system — Guide (EN): https://aifullstack.site/en/ | Guide (VI): https://aifullstack.site/
+> Part of the free FullStack AI Starter — Offer Agent + market-research, competitor-analysis and offer-packaging skills + /offer command. Full system (6 agents, 39 commands, 47 skills, CMO Engine): https://hoangbio.gumroad.com/l/fullstack-ai-business-system — Guide (EN): https://aifullstack.site/en/ | 🇻🇳 Guide (VI): https://aifullstack.site/
