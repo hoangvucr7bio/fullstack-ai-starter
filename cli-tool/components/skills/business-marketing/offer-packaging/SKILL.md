@@ -188,4 +188,4 @@ Full system — 6 agents, 39 commands, 47 skills, CMO Engine: https://hoangbio.g
 Use this skill to create offers so compelling that prospects feel they'd be foolish to pass them up.
 
 ---
-> Part of the free FullStack AI Starter — Offer Agent + market-research, competitor-analysis and offer-packaging skills + /offer command. Full system (6 agents, 39 commands, 47 skills, CMO Engine): https://hoangbio.gumroad.com/l/fullstack-ai-business-system — Guide (EN): https://aifullstack.site/en/ | 🇻🇳 Guide (VI): https://aifullstack.site/ | 🇻🇳 Handbook (VI): https://aifullstack.site/ai-cho-kinh-doanh-viet
+> Part of the free FullStack AI Starter — Offer Agent + market-research, competitor-analysis and offer-packaging skills + /offer command. Full system (6 agents, 39 commands, 47 skills, CMO Engine): https://hoangbio.gumroad.com/l/fullstack-ai-business-system — Guide (EN): https://aifullstack.site/en/ | 🇻🇳 Guide (VI): https://aifullstack.site/ | 🇻🇳 Handbook (VI): https://aifullstack.site/camnang-sudung
