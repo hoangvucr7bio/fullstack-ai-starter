@@ -2,7 +2,7 @@
 
 The free sample of the **FullStack AI Business System** — an Offer Agent, 3 business-marketing skills and the `/offer` command for Claude Code. Research a niche, analyse competitors, and package an offer that sells — before you spend a dollar on ads.
 
-> Part of the free FullStack AI Starter. Full system (6 agents, 39 commands, 47 skills, CMO Engine): https://hoangbio.gumroad.com/l/fullstack-ai-business-system — Guide (EN): https://aifullstack.site/en/ | 🇻🇳 Guide (VI): https://aifullstack.site/
+> Part of the free FullStack AI Starter. Full system (6 agents, 39 commands, 47 skills, CMO Engine): https://hoangbio.gumroad.com/l/fullstack-ai-business-system — Guide (EN): https://aifullstack.site/en/ | 🇻🇳 Guide (VI): https://aifullstack.site/ | 🇻🇳 Handbook (VI): https://aifullstack.site/ai-cho-kinh-doanh-viet
 
 ## What's inside
 
@@ -54,6 +54,7 @@ This Starter is the free sample. The full **FullStack AI Business System** ($29)
 - **Get the full kit ($29):** https://hoangbio.gumroad.com/l/fullstack-ai-business-system
 - **Guide (EN):** https://aifullstack.site/en/
 - **🇻🇳 Guide (VI):** https://aifullstack.site/
+- **🇻🇳 Handbook (VI):** https://aifullstack.site/ai-cho-kinh-doanh-viet
 - **Free Starter on Gumroad ($0):** https://hoangbio.gumroad.com/l/pwoeze
 
 ## License
