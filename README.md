@@ -57,6 +57,16 @@ This Starter is the free sample. The full **FullStack AI Business System** ($29)
 - **🇻🇳 Handbook (VI):** https://aifullstack.site/camnang-sudung
 - **Free Starter on Gumroad ($0):** https://hoangbio.gumroad.com/l/pwoeze
 
+## Quick install
+
+
+**Quick install — one copy-paste (macOS/Linux):**
+
+```bash
+git clone https://github.com/hoangvucr7bio/fullstack-ai-starter.git && cd fullstack-ai-starter && mkdir -p ~/.claude/skills ~/.claude/agents/business-marketing ~/.claude/commands/marketing && cp -r cli-tool/components/skills/business-marketing ~/.claude/skills/ && cp cli-tool/components/agents/business-marketing/offer-agent.md ~/.claude/agents/business-marketing/ && cp cli-tool/components/commands/marketing/offer.md ~/.claude/commands/marketing/
+```
+
+Then open Claude Code and run `/offer`. Prefer step-by-step? Use the manual steps above.
 ## License
 
 MIT — see [LICENSE](LICENSE). Contributions are MIT, same as the aitmpl catalog.
